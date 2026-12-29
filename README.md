@@ -1,8 +1,10 @@
-# Identifying a building’s thermal mass
+# Estimating building thermal mass from heating data
 
 [Thermal twin](twin/) · [Calibration code](study.py) · [Holdout errors](results/errors.csv)
 
-How much does a second thermal state buy on an unseen week? Across 20 heating sequences, modelling heat exchange with the building mass cut mean room-temperature RMSE from 0.887 to 0.121 °C. An unmeasured daytime heat source more than doubled the remaining error.
+On the final week of 20 simulated heating sequences, adding a thermal mass state reduced mean room-temperature RMSE from 0.887 to 0.121 °C. Unmeasured daytime heat gains more than doubled the remaining error.
+
+The [20-sequence results](results/mismatch.csv) summarise the repeated experiment. The [example trajectory](results/trajectory.csv) and [errors](results/errors.csv) describe one run.
 
 ![Free-running temperatures over the final seven days for seed 8. The dots are noisy observations.](results/figure.svg)
 
